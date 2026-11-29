@@ -197,7 +197,7 @@
 		"panorama_focus_world_panels"		"false"
 		"panorama_joystick_enabled"		"false"
 		"panorama_toggledebugger_mode"		"1"
-		"password"		"Refrag58798"
+		"password"		"Refrag16265"
 		"player0_using_joystick"		"false"
 		"player_botdifflast_s"		"2"
 		"player_competitive_maplist_2v2_10_0_7B2B4F7"		"mg_de_cbble,mg_de_inferno,mg_de_nuke,mg_de_overpass,mg_de_vertigo,mg_de_debris,mg_de_eldorado,mg_de_poseidon"
@@ -348,8 +348,8 @@
 		"ui_playsettings_maps_official_gungameprogressive"		"mg_skirmish_armsrace"
 		"ui_playsettings_maps_official_retakes"		"mg_casualalpha"
 		"ui_playsettings_maps_official_rush"		"mg_rush_001"
-		"ui_playsettings_maps_workshop"		"@workshop/3842993433/c2k_fps_benchmark"
-		"ui_playsettings_mode_listen"		"competitive"
+		"ui_playsettings_maps_workshop"		"@workshop/3086023598/5e_aimhub"
+		"ui_playsettings_mode_listen"		"rush"
 		"ui_playsettings_mode_official_v20"		"rush"
 		"ui_playsettings_survival_solo"		"0"
 		"ui_playsettings_warmup_map_name"		"de_mirage"
@@ -379,6 +379,6 @@
 		"voice_webrtc_hpf"		"true"
 		"voice_webrtc_ns"		"true"
 		"voice_webrtc_ns_level"		"2"
-		"volume"		"0.9"
+		"volume"		"0.2"
 	}
 }
